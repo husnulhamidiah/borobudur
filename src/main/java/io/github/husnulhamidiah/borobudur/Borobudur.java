@@ -1,10 +1,10 @@
-package com.husnulhamidiah.borobudur;
+package io.github.husnulhamidiah.borobudur;
 
 import clojure.java.api.Clojure;
 import clojure.lang.IFn;
 import clojure.lang.PersistentArrayMap;
 import clojure.lang.PersistentHashMap;
-import com.husnulhamidiah.borobudur.contract.Constant;
+import io.github.husnulhamidiah.borobudur.contract.Constant;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -41,3 +41,4 @@ public class Borobudur {
         zigguratMain.invoke(PersistentHashMap.create(zigguratArgs));
     }
 }
+

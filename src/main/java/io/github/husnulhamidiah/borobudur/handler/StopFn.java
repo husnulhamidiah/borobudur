@@ -1,4 +1,4 @@
-package com.husnulhamidiah.borobudur.handler;
+package io.github.husnulhamidiah.borobudur.handler;
 
 import clojure.lang.AFunction;
 

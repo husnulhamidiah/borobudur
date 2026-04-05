@@ -49,6 +49,25 @@ Ziggurat (upstream runtime):
 ./gradlew test
 ```
 
+## Publish to Maven (GitHub Actions)
+
+This repo includes a workflow at `.github/workflows/publish-maven.yml`.
+
+- Trigger automatically by pushing a tag like `v1.0.0`.
+- Or run manually from the GitHub Actions tab (`workflow_dispatch`).
+
+Set repository secrets before publishing:
+
+- `MAVEN_REPOSITORY_URL` (single URL), or use both `MAVEN_RELEASE_URL` and `MAVEN_SNAPSHOT_URL`.
+- `MAVEN_USERNAME`
+- `MAVEN_PASSWORD`
+
+The workflow runs:
+
+```bash
+./gradlew clean test publish
+```
+
 ## Run Kafka Locally (Optional)
 
 This repository includes a local Kafka setup:
@@ -66,11 +85,11 @@ This starts:
 
 ```java
 import clojure.lang.IFn;
-import com.husnulhamidiah.borobudur.Borobudur;
-import com.husnulhamidiah.borobudur.contract.Constant;
-import com.husnulhamidiah.borobudur.handler.HandlerFn;
-import com.husnulhamidiah.borobudur.handler.StartFn;
-import com.husnulhamidiah.borobudur.handler.StopFn;
+import io.github.husnulhamidiah.borobudur.Borobudur;
+import io.github.husnulhamidiah.borobudur.contract.Constant;
+import io.github.husnulhamidiah.borobudur.handler.HandlerFn;
+import io.github.husnulhamidiah.borobudur.handler.StartFn;
+import io.github.husnulhamidiah.borobudur.handler.StopFn;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

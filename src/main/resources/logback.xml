@@ -6,7 +6,7 @@
         </encoder>
     </appender>
 
-    <logger name="com.husnulhamidiah" level="INFO"/>
+    <logger name="io.github.husnulhamidiah" level="INFO"/>
     <logger name="org.apache.kafka" level="INFO"/>
 
     <root level="INFO">

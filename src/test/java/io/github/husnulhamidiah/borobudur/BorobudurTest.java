@@ -1,6 +1,6 @@
-package com.husnulhamidiah.borobudur;
+package io.github.husnulhamidiah.borobudur;
 
-import com.husnulhamidiah.borobudur.contract.Constant;
+import io.github.husnulhamidiah.borobudur.contract.Constant;
 import clojure.lang.IFn;
 import org.junit.jupiter.api.Test;
 import org.mockito.MockedStatic;
@@ -48,3 +48,4 @@ class BorobudurTest {
         }));
     }
 }
+

@@ -1,11 +1,11 @@
-package com.husnulhamidiah;
+package io.github.husnulhamidiah;
 
 import clojure.lang.IFn;
-import com.husnulhamidiah.borobudur.Borobudur;
-import com.husnulhamidiah.borobudur.contract.Constant;
-import com.husnulhamidiah.borobudur.handler.HandlerFn;
-import com.husnulhamidiah.borobudur.handler.StartFn;
-import com.husnulhamidiah.borobudur.handler.StopFn;
+import io.github.husnulhamidiah.borobudur.Borobudur;
+import io.github.husnulhamidiah.borobudur.contract.Constant;
+import io.github.husnulhamidiah.borobudur.handler.HandlerFn;
+import io.github.husnulhamidiah.borobudur.handler.StartFn;
+import io.github.husnulhamidiah.borobudur.handler.StopFn;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

@@ -1,4 +1,4 @@
-package com.husnulhamidiah.borobudur.contract;
+package io.github.husnulhamidiah.borobudur.contract;
 
 import clojure.lang.Keyword;
 
@@ -13,3 +13,4 @@ public class Constant {
     public static final Keyword STREAM_ROUTES = Keyword.intern("stream-routes");
     public static final Keyword DEFAULT = Keyword.intern("default");
 }
+
