@@ -170,3 +170,8 @@ Or pass a custom payload:
 - This repo currently demonstrates a single `:default` route mapping to one `handler-fn`.
 - The payload type delivered to `HandlerFn` is provided by the underlying Ziggurat pipeline.
 - If you need additional routes or advanced routing, extend `Borobudur.Run(...)` map construction accordingly.
+
+## License
+
+This project is licensed under the MIT License - see the `LICENSE.md` file for details.
+
