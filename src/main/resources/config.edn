@@ -1,0 +1,35 @@
+{:ziggurat       {:app-name      "order-generic-worker"
+                  :env           [:dev :keyword]
+                  :nrepl-server  {:port [3000 :int]}
+                  :stream-router {:default {:is-consuming         true
+                                            :application-id       "order-generic-worker"
+                                            :bootstrap-servers    "127.0.0.1:6668"
+                                            :stream-threads-count [1 :int]
+                                            :changelog-topic-replication-factor [1 :int]
+                                            :origin-topic         "order-events"
+                                            :dlq-topic            "order-events-dlq"
+                                            :proto-class          "com.example.order.generic.Order"
+                                            :producer             {:bootstrap-servers                     "127.0.0.1:6668"
+                                                                   :acks                                  "all"
+                                                                   :retries-config                        [5 :int]
+                                                                   :max-in-flight-requests-per-connection [5 :int]
+                                                                   :enable-idempotence                    false
+                                                                   :value-serializer                      "org.apache.kafka.common.serialization.ByteArraySerializer"
+                                                                   :key-serializer                        "org.apache.kafka.common.serialization.StringSerializer"}}}
+                  :statsd       {:host    "localhost"
+                                 :port    [8125 :int]
+                                 :enabled [false :bool]
+                                 :stats-prefix "example.order-generic-worker"}
+                  :retry         {:enabled [false :bool]}
+                  :prometheus    {:port [9002 :int]
+                                  :enabled [false :bool]}
+                  :ssl                                            {:enabled                 false
+                                                                   :ssl-truststore-location "/etc/kafka/certs/truststore.p12"
+                                                                   :ssl-truststore-password "ssl-truststore-password"
+                                                                   :mechanism               "OAUTHBEARER"
+                                                                   :protocol                "SASL_SSL"
+                                                                   :login-callback-handler  "io.example.kafka.security.oauthbearer.PodLoginCallbackHandler"
+                                                                   :jaas                    {:login-module "org.apache.kafka.common.security.oauthbearer.OAuthBearerLoginModule"}}
+                  :jobs          {:instant {:worker-count [4 :int] :prefetch-count [4 :int]}}
+                  :http-server   {:port [8080 :int] :thread-count [100 :int]}
+                  :log-level     "INFO"}}
